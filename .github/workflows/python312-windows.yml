@@ -35,7 +35,7 @@ jobs:
       with:
         python-version: 3.12
 
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
 
     - name: Prepare test
       uses: ./.github/actions/prepare-test
